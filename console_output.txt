@@ -1,0 +1,131 @@
+Shape: (1339, 43)
+
+Data types:
+ total_cup_points         float64
+species                      str
+owner                        str
+country_of_origin            str
+farm_name                    str
+lot_number                   str
+mill                         str
+ico_number                   str
+company                      str
+altitude                     str
+region                       str
+producer                     str
+number_of_bags             int64
+bag_weight                   str
+in_country_partner           str
+harvest_year                 str
+grading_date                 str
+owner_1                      str
+variety                      str
+processing_method            str
+aroma                    float64
+flavor                   float64
+aftertaste               float64
+acidity                  float64
+body                     float64
+balance                  float64
+uniformity               float64
+clean_cup                float64
+sweetness                float64
+cupper_points            float64
+moisture                 float64
+category_one_defects       int64
+quakers                  float64
+color                        str
+category_two_defects       int64
+expiration                   str
+certification_body           str
+certification_address        str
+certification_contact        str
+unit_of_measurement          str
+altitude_low_meters      float64
+altitude_high_meters     float64
+altitude_mean_meters     float64
+
+Missing values:
+ total_cup_points            0
+species                     0
+owner                       7
+country_of_origin           1
+farm_name                 359
+lot_number               1063
+mill                      318
+ico_number                159
+company                   209
+altitude                  226
+region                     59
+producer                  232
+number_of_bags              0
+bag_weight                  0
+in_country_partner          0
+harvest_year               47
+grading_date                0
+owner_1                     7
+variety                   226
+processing_method         170
+aroma                       0
+flavor                      0
+aftertaste                  0
+acidity                     0
+body                        0
+balance                     0
+uniformity                  0
+clean_cup                   0
+sweetness                   0
+cupper_points               0
+moisture                    0
+category_one_defects        0
+quakers                     1
+color                     270
+category_two_defects        0
+expiration                  0
+certification_body          0
+certification_address       0
+certification_contact       0
+unit_of_measurement         0
+altitude_low_meters       230
+altitude_high_meters      230
+altitude_mean_meters      230
+
+Summary statistics:
+                        count     mean      std  min      25%      50%      75%        max
+total_cup_points      1339.0    82.09     3.50  0.0    81.08    82.50    83.67      90.58
+number_of_bags        1339.0   154.18   129.99  0.0    14.00   175.00   275.00    1062.00
+aroma                 1339.0     7.57     0.38  0.0     7.42     7.58     7.75       8.75
+flavor                1339.0     7.52     0.40  0.0     7.33     7.58     7.75       8.83
+aftertaste            1339.0     7.40     0.40  0.0     7.25     7.42     7.58       8.67
+acidity               1339.0     7.54     0.38  0.0     7.33     7.58     7.75       8.75
+body                  1339.0     7.52     0.37  0.0     7.33     7.50     7.67       8.58
+balance               1339.0     7.52     0.41  0.0     7.33     7.50     7.75       8.75
+uniformity            1339.0     9.83     0.55  0.0    10.00    10.00    10.00      10.00
+clean_cup             1339.0     9.84     0.76  0.0    10.00    10.00    10.00      10.00
+sweetness             1339.0     9.86     0.62  0.0    10.00    10.00    10.00      10.00
+cupper_points         1339.0     7.50     0.47  0.0     7.25     7.50     7.75      10.00
+moisture              1339.0     0.09     0.05  0.0     0.09     0.11     0.12       0.28
+category_one_defects  1339.0     0.48     2.55  0.0     0.00     0.00     0.00      63.00
+quakers               1338.0     0.17     0.83  0.0     0.00     0.00     0.00      11.00
+category_two_defects  1339.0     3.56     5.31  0.0     0.00     2.00     4.00      55.00
+altitude_low_meters   1109.0  1750.71  8669.44  1.0  1100.00  1310.64  1600.00  190164.00
+altitude_high_meters  1109.0  1799.35  8668.81  1.0  1100.00  1350.00  1650.00  190164.00
+altitude_mean_meters  1109.0  1775.03  8668.63  1.0  1100.00  1310.64  1600.00  190164.00
+
+Duplicate rows: 0
+
+Impossible altitudes: 25, zero moisture: 264
+Missing values after cleaning: 0
+
+After standardisation:
+                        count  mean  std   min   25%   50%   75%    max
+altitude_mean_meters  1338.0  -0.0  1.0 -2.63 -0.55 -0.00  0.65   5.58
+moisture              1338.0  -0.0  1.0 -4.93 -0.00 -0.00  0.49   8.37
+category_one_defects  1338.0   0.0  1.0 -0.19 -0.19 -0.19 -0.19  24.52
+category_two_defects  1338.0   0.0  1.0 -0.67 -0.67 -0.29  0.08   9.68
+quakers               1338.0  -0.0  1.0 -0.21 -0.21 -0.21 -0.21  13.02
+altitude_mean_meters: limits -2.361 to 2.461, outliers 37
+moisture: limits -0.742 to 1.229, outliers 140
+Rows: 1338 -> 1162 (removed 176)
+
+Final shape: (1162, 25)
